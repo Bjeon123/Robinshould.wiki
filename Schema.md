@@ -10,14 +10,14 @@
 | first_name      | text      | not null                  |
 | last_name       | text      | not null                  |
 
-###Watchlist
+### Watchlist
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
 | id      | integer   | not null, primary key |
 | user_id | integer   | not null, foreign key |
 | name    | text      | not null, unique      |
 
-###Stock
+### Stock
 | Column        | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
@@ -25,7 +25,7 @@
 | ticker_symbol | text      | not null, unique      |
 | company_name  | text      | not null, unique      |
 
-###Stock Holding
+### Stock Holding
 | Column        | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
