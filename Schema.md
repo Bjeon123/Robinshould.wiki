@@ -34,5 +34,9 @@
 | price_bought  | integer   | not null              |
 | shares_bought | integer   | not null              |
 
-###
+### Portfolio
+| Column  | data type | details               |
+|---------|-----------|-----------------------|
+| id      | integer   | not null, primary key |
+| user_id | integer   | not null, foreign key |
 
