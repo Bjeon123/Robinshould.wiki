@@ -1,3 +1,5 @@
 # Backend Routes
 ------------------------------------------
-`users`
+## HTML
+* `GET /` `StaticPagesController#root`
+------------------------------------------
