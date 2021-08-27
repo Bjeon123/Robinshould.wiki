@@ -5,4 +5,22 @@
 ------------------------------------------
 ## API Endpoints
 ------------------------------------------
-`users`
+### Users
+`GET /api/users/:id` return the details of a user's information
+`POST /api/users/` signs a user up and logs the user in
+`EDIT /api/users/:id` will render the form the user uses to update their information
+`PATCH /api/users/:id` will allow user to edit their information
+`GET/api/users/:id/watchlist` gets the watchlists of a user
+`GET/api/users/:id/portfolio` gets the portfolio of a user
+`GET/api/users/:id/stock_holding` gets the transaction history of a user
+
+### Session
+`POST /api/session` logs in a user with an account
+`DELETE api/session` logs a user out of the account
+
+### Stock
+`GET /api/stocks/search` custom route gets top 5 stocks that match with the user is searching for 
+`GET /api/stocks/:id` gets the stock data of a certain stock
+
+
+
