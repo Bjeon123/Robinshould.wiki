@@ -10,7 +10,7 @@
         * Watchlist
 
 ## If Not Logged In
-* ./
+* /
     */SignUp
     */SignIn
     */DemoUser
