@@ -16,11 +16,11 @@
     * /DemoUser
 
 ## If Signed In
-* /home
+* /home - Has almost all functionality in the home page
     * Search Bar
     * Portfolio
     * Watchlists
 * ./logout
-* ./settings
-//Users can change their account settings
+* ./settings - Users can change their account settings
+* ./stocks/ticker_name - Shows info for a single stock
 
