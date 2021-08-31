@@ -18,6 +18,7 @@
 | id      | integer   | not null, primary key |
 | user_id | integer   | not null, foreign key, indexed |
 | name    | text      | not null, indexed, unique      |
+| stock_ids |integer | not null, indexed  |
 * Name of watchlist will be indexed with user_id, because users cannot have more than one watchlist with the same name
 * user_id references the user that the watchlist belongs to
 
@@ -39,6 +40,7 @@
 | stock_id      | integer   | not null, foreign key |
 | price_bought  | integer   | not null              |
 | shares_bought | integer   | not null              |
+| price_sold  | integer   | not null              |
 * Stocks can be held by a user that has a price bought at 
 * user_id refers to the owner of the stock
 * Number of shares owned is required 
@@ -48,6 +50,7 @@
 |---------|-----------|-----------------------|
 | id      | integer   | not null, primary key |
 | user_id | integer   | not null, foreign key |
+| stock_ids |integer | not null, indexed  |
 * Each user has only one portfolio 
 * user_id refers to the portfolio owner
 
