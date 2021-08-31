@@ -11,9 +11,9 @@
 
 ## If Not Logged In
 * /
-    */SignUp
-    */SignIn
-    */DemoUser
+    * /SignUp
+    * /SignIn
+    * /DemoUser
 
 ## If Signed In
 * /home
