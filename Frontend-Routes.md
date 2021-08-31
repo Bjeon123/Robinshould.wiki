@@ -20,9 +20,6 @@
     * Search Bar
     * Portfolio
     * Watchlists
-</br>
-// RobinHood has almost everything in the home page without many routes
-</br>
 * ./logout
 * ./settings
 //Users can change their account settings
