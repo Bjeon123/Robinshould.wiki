@@ -3,13 +3,15 @@
 ### Users
 | Column          | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key.    |
-| email           | text      | not null, unique, indexed |
-| password_digest | text      | not null                  |
-| session_token   | text      | not null, unique, indexed |
-| first_name      | text      | not null                  |
-| last_name       | text      | not null                  |
-| total_capital   | integer   | not null                  |
+| `id`          | integer   | not null, primary key.    |
+| `email`           | text      | not null, unique, indexed |
+| `password_digest` | text      | not null                  |
+| `session_token`   | text      | not null, unique, indexed |
+| `first_name`      | text      | not null                  |
+| `last_name`       | text      | not null                  |
+| `total_capital`   | integer   | not null                  |
+| `created_at`    | date      | not null     |
+| `updated_at`    | date      | not null     |
 * indexed on email, unique
 * indexed on session token unique
 
