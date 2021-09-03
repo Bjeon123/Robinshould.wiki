@@ -21,7 +21,7 @@ My project Robinshould is a clone of a website called Robinhood that allows user
 * A form will be present that allows you to buy and sell stocks with different transaction options
 * Buying and selling stock will change the stocks that the user owns on the backend
 
-**5.Watchlist (1 day)**
+**5. Watchlist (1 day)**
 * Logged in users will be able to create several watchlists with the stocks that they want to see frequently
 * Watchlists can be updated by adding and removing stocks from an individual watchlist
 * Watchlists can also be deleted 
