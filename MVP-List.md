@@ -3,7 +3,7 @@ My project Robinshould is a clone of a website called Robinhood that allows user
 
 **MVP List**
 ------------------------------------
-**1. Hosting on Heroku **
+**1. Hosting on Heroku**
 
 **2. Splash/Authentication (2 days)**
 * Frontpage of the website allows for users to sign in and sign up
