@@ -39,7 +39,6 @@ My project Robinshould is a clone of a website called Robinhood that allows user
 ### Search by popularity
 + if the user types in input into the search bar that matches multiple stocks, the most popular stocks come first
 ### Charting
-+ Stock data changes dynamically with timeframe and automatically updates
 + On hover on the stock chart the price at that point is shown on the screen
 
 
