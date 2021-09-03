@@ -19,12 +19,11 @@
     * `Splash Body`
 
 ## If Signed In
-* `/home`
+* `/userId`
     * `Header`
     * `SearchBar`
-    * Portfolio
-    * Watchlists
     * `Portfolio`
-    * `Watchlist`
+    * `Watchlists``
     * `News`
+     * 
 
