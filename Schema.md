@@ -9,6 +9,7 @@
 | `session_token`   | text      | not null, unique, indexed |
 | `first_name`      | text      | not null                  |
 | `last_name`       | text      | not null                  |
+| `address`       | text      | not null                  |
 | `total_capital`   | integer   | not null                  |
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
@@ -33,6 +34,8 @@
 | `user_id` | integer   | not null, foreign key, indexed |
 | `name`    | text      | not null, indexed, unique      |
 | `stock_ids` |integer | not null, indexed  |
+| `created_at`    | date      | not null     |
+| `updated_at`    | date      | not null     |
 * `belongs_to` `user`
 * `has_many` `stocks`
 
@@ -46,6 +49,8 @@
 | `price_bought`  | integer   | not null              |
 | `shares_bought` | integer   | not null              |
 | `price_sold`  | integer     |                       |
+| `created_at`    | date      | not null     |
+| `updated_at`    | date      | not null     |
 * `belongs_to` `user`
 
 ### portfolios
@@ -53,6 +58,8 @@
 |---------|-----------|-----------------------|
 | `id`      | integer   | not null, primary key |
 | `user_id` | integer   | not null, foreign key, indexed |
+| `created_at`    | date      | not null     |
+| `updated_at`    | date      | not null     |
 * `indexed on` `[user_id, id]`
 
 
