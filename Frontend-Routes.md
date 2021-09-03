@@ -28,5 +28,11 @@
 *  `/userId/stocks/:id`
     * `StockData`
     * `TransactionForm`
+* `/userId/account`
+    * `TransactionHistory`
+    * `LinkToEdit`
+* `/userId/account/edit`
+    * `UpdateUserInfoForm`
+    * `UpdateFundsForm`
 
 
