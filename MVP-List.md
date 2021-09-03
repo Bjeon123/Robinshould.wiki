@@ -1,8 +1,6 @@
 
 My project Robinshould is a clone of a website called Robinhood that allows users to trade stocks. Robinhood has a great user interface for showing stock data as well as searching for stock and financial news. All functionality that exists in the website Robinhood will be replicated in this clone.
 
-**MVP List**
-------------------------------------
 **1. Hosting on Heroku**
 
 **2. Splash/Authentication (2 days)**
