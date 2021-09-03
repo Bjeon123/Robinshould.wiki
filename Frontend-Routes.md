@@ -4,7 +4,6 @@
     * App
         * Navbar Header
             * Account Settings
-            * SearchBar
         * SearchBar
         * Portfolio
         * Watchlist
