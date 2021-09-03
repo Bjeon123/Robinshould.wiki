@@ -16,7 +16,7 @@
 * `has_many` `watchlists`
 
 
-### Stocks
+### stocks
 | Column        | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -26,7 +26,7 @@
 | `updated_at`    | date      | not null     |
 * `has_many` `stock_holdings`
 
-### Watchlists
+### watchlists
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
 | `id`      | integer   | not null, primary key |
@@ -48,7 +48,7 @@
 | `price_sold`  | integer     |                       |
 * `belongs_to` `user`
 
-### Portfolio
+### portfolios
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
 | `id`      | integer   | not null, primary key |
