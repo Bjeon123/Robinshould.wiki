@@ -47,7 +47,7 @@
 | `user_id`       | integer   | not null, foreign key, indexed |
 | `stock_id`      | integer   | not null, foreign key, indexed |
 | `price_bought`  | float    | not null              |
-| `shares_bought` | integer   | not null              |
+| `shares_bought` | float    | not null              |
 | `price_sold`  | float     |                       |
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
