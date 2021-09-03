@@ -37,8 +37,18 @@
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
 * `belongs_to` `user`
-* `has_many` `stocks`
+* `has_many through` `stocks`
 
+### watchlist_joins
+| Column  | data type | details               |
+|---------|-----------|-----------------------|
+| `id`      | integer   | not null, primary key |
+| `watchlist_id` | integer   | not null, foreign key, indexed |
+| `stock_id`    | integer      | not null, foreign key, indexed|
+| `created_at`    | date      | not null     |
+| `updated_at`    | date      | not null     |
+* `belongs_to` `watchlist`
+* `belongs_to` `stock`
 
 ### stock_holdings
 | Column        | data type | details               |
