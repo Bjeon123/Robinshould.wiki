@@ -15,13 +15,11 @@
                 id: 1,
                 name: "Tech Stocks",
                 user_id: 1,
-                stock_ids: [3,23,18]
             },
             2: {
                 id: 2,
                 name: "Growth Stocks",
                 user_id: 1,
-                stock_ids: [46,10,12]
             }
         },
         stocks: {
@@ -58,14 +56,7 @@
                 shares_bought: 130,
                 price_sold: 56.50
             }
-        },
-        Portfolio: {
-            1: {
-                id: 1,
-                user_id: 1,
-                stock_ids: [10,15]
-            }
-        },
+        }
     },
     ui: {
         loading: false,
