@@ -4,15 +4,27 @@
 | Column          | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key.    |
-| password_digest | text      | not null                  |
 | email           | text      | not null, unique, indexed |
+| password_digest | text      | not null                  |
 | session_token   | text      | not null, unique, indexed |
 | first_name      | text      | not null                  |
 | last_name       | text      | not null                  |
+| total_capital   | integer   | not null                  |
 * indexed on email, unique
 * indexed on session token unique
 
-### Watchlist
+### Stocks
+| Column        | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| ticker_symbol | text      | not null, unique      |
+| company_name  | text      | not null, unique      |
+| created_at    | date      | not null     |
+| updated_at    | date      | not null     |
+* Stock can belong to a watchlist
+* Stocks must have a ticker and a company name that are unique
+
+### Watchlists
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
 | id      | integer   | not null, primary key |
@@ -22,15 +34,6 @@
 * Name of watchlist will be indexed with user_id, because users cannot have more than one watchlist with the same name
 * user_id references the user that the watchlist belongs to
 
-### Stock
-| Column        | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| watchlist_id  | integer   | foreign key           |
-| ticker_symbol | text      | not null, unique      |
-| company_name  | text      | not null, unique      |
-* Stock can belong to a watchlist
-* Stocks must have a ticker and a company name that are unique
 
 ### Stock Holding
 | Column        | data type | details               |
