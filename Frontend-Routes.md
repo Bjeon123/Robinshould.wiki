@@ -23,7 +23,10 @@
     * `Header`
     * `SearchBar`
     * `Portfolio`
-    * `Watchlists``
+    * `Watchlists`
     * `News`
-        * 
+*  `/userId/stocks/:id`
+    * `StockData`
+    * `TransactionForm`
+
 
