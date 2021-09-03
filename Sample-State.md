@@ -5,6 +5,7 @@
             1: {
                 id: 1,
                 email: "sam@gmail.com",
+                address: "123 sesame st",
                 fname: "Sam",
                 lname: "Jeon"
             }
