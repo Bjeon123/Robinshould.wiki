@@ -1,4 +1,5 @@
 Welcome to the Robinshould wiki!
+My project Robinshould is a clone of a website called Robinhood that allows users to trade stocks. Robinhood has a great user interface for showing stock data as well as searching for stock and financial news. 
 
 **MVP List**
 ------------------------------------
