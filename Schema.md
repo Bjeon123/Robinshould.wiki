@@ -63,13 +63,3 @@
 | `updated_at`    | date      | not null     |
 * `belongs_to` `user`
 
-### portfolios
-| Column  | data type | details               |
-|---------|-----------|-----------------------|
-| `id`      | integer   | not null, primary key |
-| `user_id` | integer   | not null, foreign key, indexed |
-| `created_at`    | date      | not null     |
-| `updated_at`    | date      | not null     |
-* `indexed on` `[user_id, id]`
-
-
