@@ -7,12 +7,6 @@
                 email: "sam@gmail.com",
                 fname: "Sam",
                 lname: "Jeon"
-            },
-            2: {
-                id: 2,
-                email: "justin@gmail.com",
-                fname: "Justin",
-                lname: "Rivera"
             }
         },
         watchlists: {
@@ -22,7 +16,7 @@
                 user_id: 1,
                 stock_ids: [3,23,18]
             },
-            1: {
+            2: {
                 id: 2,
                 name: "Growth Stocks",
                 user_id: 1,
@@ -35,12 +29,12 @@
                 ticker_symbol: "AMD",
                 company_name: "Advanced Micro Devices"
             },
-            10: {
+            23: {
                 id: 10,
                 ticker_symbol: "FB",
                 company_name: "Facebook"
             },
-            12: {
+            18: {
                 id: 12,
                 ticker_symbol: "MSFT",
                 company_name: "Microsoft"
@@ -69,17 +63,12 @@
                 id: 1,
                 user_id: 1,
                 stock_ids: [10,15]
-            },
-            1: {
-                id: 2,
-                user_id: 2,
-                stock_ids: [11,32]
-            },
+            }
         },
     },
     ui: {
         loading: false,
-        modal: "signup"
+        modal: "logout"
     },
     session: {
         user_id: 1,
