@@ -29,10 +29,10 @@
 ### Watchlists
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
-| id      | integer   | not null, primary key |
-| user_id | integer   | not null, foreign key, indexed |
-| name    | text      | not null, indexed, unique      |
-| stock_ids |integer | not null, indexed  |
+| `id`      | integer   | not null, primary key |
+| `user_id` | integer   | not null, foreign key, indexed |
+| `name`    | text      | not null, indexed, unique      |
+| `stock_ids` |integer | not null, indexed  |
 * `belongs_to` `user`
 * `has_many` `stocks`
 
@@ -40,19 +40,19 @@
 ### stock_holdings
 | Column        | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| user_id       | integer   | not null, foreign key, indexed |
-| stock_id      | integer   | not null, foreign key, indexed |
-| price_bought  | integer   | not null              |
-| shares_bought | integer   | not null              |
-| price_sold  | integer     |                       |
+| `id`            | integer   | not null, primary key |
+| `user_id`       | integer   | not null, foreign key, indexed |
+| `stock_id`      | integer   | not null, foreign key, indexed |
+| `price_bought`  | integer   | not null              |
+| `shares_bought` | integer   | not null              |
+| `price_sold`  | integer     |                       |
 * `belongs_to` `user`
 
 ### Portfolio
 | Column  | data type | details               |
 |---------|-----------|-----------------------|
-| id      | integer   | not null, primary key |
-| user_id | integer   | not null, foreign key, indexed |
+| `id`      | integer   | not null, primary key |
+| `user_id` | integer   | not null, foreign key, indexed |
 * `indexed on` `[user_id, id]`
 
 
