@@ -2,17 +2,21 @@
 --------------------------
 * Root
     * App
-        * Navbar Header
-            * Account Settings
-        * SearchBar
-        * Portfolio
-        * Watchlist
-
+        * `Navbar Header`
+            * `Account Settings`
+                * `Wallet`
+                * `Transactions`
+        * `SearchBar`
+        * `Portfolio`
+        * `Watchlist`
+        * `News`
 ## If Not Logged In
-* /
-    * /SignUp
-    * /SignIn
-    * /DemoUser
+* `/`
+    * `Splash Header`
+        * `Login`
+        * `Logout`
+        * `Demo User`
+    * `Splash Body`
 
 ## If Signed In
 * /home - Has almost all functionality in the home page
