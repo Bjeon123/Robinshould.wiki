@@ -4,12 +4,12 @@
 | Column          | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key.    |
-| `email`           | text      | not null, unique, indexed |
-| `password_digest` | text      | not null                  |
-| `session_token`   | text      | not null, unique, indexed |
-| `first_name`      | text      | not null                  |
-| `last_name`       | text      | not null                  |
-| `address`       | text      | not null                  |
+| `email`           | string      | not null, unique, indexed |
+| `password_digest` | string      | not null                  |
+| `session_token`   | string      | not null, unique, indexed |
+| `first_name`      | string      | not null                  |
+| `last_name`       | string      | not null                  |
+| `address`       | string       | not null                  |
 | `total_capital`   | integer   | not null                  |
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
@@ -21,8 +21,8 @@
 | Column        | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
-| `ticker_symbol` | text      | not null, unique      |
-| `company_name`  | text      | not null, unique      |
+| `ticker_symbol` | string       | not null, unique      |
+| `company_name`  | string       | not null, unique      |
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
 * `has_many` `stock_holdings`
@@ -32,7 +32,7 @@
 |---------|-----------|-----------------------|
 | `id`      | integer   | not null, primary key |
 | `user_id` | integer   | not null, foreign key, indexed |
-| `name`    | text      | not null, indexed, unique      |
+| `name`    | string       | not null, indexed, unique      |
 | `stock_ids` |integer | not null, indexed  |
 | `created_at`    | date      | not null     |
 | `updated_at`    | date      | not null     |
